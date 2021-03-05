@@ -1,5 +1,9 @@
 ![DayZ Expansion](https://i.imgur.com/cTbqjAr.png)
 
+* You can download the **Expansion Missions** at: [https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases)  
+* Documentations for Expansion is available at: [https://github.com/salutesh/DayZ-Expansion-Scripts/wiki](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
+* Documentation about the **Server Settings** is available at: [https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Server-settings)
+
 ![table of contents](https://i.imgur.com/I0CimIG.png)
 
 ## [Latest STABLE Update (1.5.1195 - DayZ 1.11 - Tuesday, 16 Febuary 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1195)
