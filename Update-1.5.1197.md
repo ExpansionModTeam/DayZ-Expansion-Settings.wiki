@@ -45,6 +45,6 @@ You need to add this settings. You can a setting by hand (manualy) or by deletin
 | Added | Integrer | PickLockToolDamagePercent | How much damage the tool will take when completing the action. In percentage (**from 0 to 100**) |
 | Added | Boolean | DisableVehicleDamage | If set to 1, the vehicles can't take damage from impact and won't knock out the crew (not bullet proof) |
 | Added | Float | VehicleCrewDamageMultiplier | Damage multiplier for the crew. How fast they will blackout or die. 1 is default and 0 is no damage |
-| Added | Float | VehicleSpeedDamageMultiplier | Damage multiplier for the speed of the car. Above 0 is weaker and bellow 0 is stronger. |
+| Added | Float | VehicleSpeedDamageMultiplier | Damage multiplier for the speed of the car. Above 0 is weaker and below 0 is stronger. |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-VehicleSettings)
