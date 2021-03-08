@@ -39,9 +39,10 @@ You need to add this settings. You can a setting by hand (manualy) or by deletin
 | Added | Integrer | MasterKeyPairingMode |  **-1** = infinite uses \ **0** = disabled \ **1** = limited uses before becoming a normal car key (MasterKeyUses) \ **2** = renewable with a electronicalrepairkit or a keygrinder (will also use MasterKeyUses) \ **3** = renewable with a keygrinder (will also use MasterKeyUses) |
 | Added | Integrer | MasterKeyUses | Amount of times the masterkey can pair unpaired keys |
 | Added | Boolean | CanPickLock | If set to 1, will allow players to lock pick vehicles |
+| Added | Array | PickLockTools | What tools can lock pick vehicles |
 | Added | Integrer | PickLockChancePercent | The Percentage of chance to successfully lock pick a vehicle (**from 0 to 100**) |
 | Added | Integrer | PickLockTimeSeconds | How many seconds it will take to do the lock pick action |
-| Added | Array | PickLockTools | What tools can lock pick vehicles |
+| Added | Integrer | PickLockToolDamagePercent | How much damage the tool will take when completing the action. In percentage (**from 0 to 100**) |
 | Added | Boolean | DisableVehicleDamage | If set to 1, the vehicles can't take damage from impact and won't knock out the crew (not bullet proof) |
 | Added | Float | VehicleCrewDamageMultiplier | Damage multiplier for the crew. How fast they will blackout or die. 1 is default and 0 is no damage |
 | Added | Float | VehicleSpeedDamageMultiplier | Damage multiplier for the speed of the car. Above 0 is weaker and bellow 0 is stronger. |
