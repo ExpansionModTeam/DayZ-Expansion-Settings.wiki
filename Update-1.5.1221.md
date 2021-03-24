@@ -26,24 +26,24 @@ You need to add this settings. You can a setting by hand (manualy) or by deletin
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | NaN | SafeRaidTools| My Description |
-| Added | NaN | SafeRaidToolTimeSeconds | My Description |
-| Added | NaN | SafeRaidToolCycles | My Description |
-| Added | NaN | SafeRaidToolDamagePercent | My Description |
-| Added | NaN | CanRaidBarbedWire | My Description |
-| Added | NaN | BarbedWireRaidTools | My Description |
-| Added | NaN | BarbedWireRaidToolTimeSeconds | My Description |
-| Added | NaN | BarbedWireRaidToolCycles | My Description |
-| Added | NaN | BarbedWireRaidToolDamagePercent | My Description |
-| Added | NaN | CanRaidLocksOnWalls | My Description |
-| Added | NaN | CanRaidLocksOnFences | My Description |
-| Added | NaN | CanRaidLocksOnTents | My Description |
-| Added | NaN | LockRaidTools | My Description |
-| Added | NaN | LockOnWallRaidToolTimeSeconds | My Description |
-| Added | NaN | LockOnFenceRaidToolTimeSeconds | My Description |
-| Added | NaN | LockOnTentRaidToolTimeSeconds | My Description |
-| Added | NaN | LockRaidToolCycles | My Description |
-| Added | NaN | LockRaidToolDamagePercent | My Description |
+| Added | Array | SafeRaidTools| List of tools allowed for raiding safes |
+| Added | Integrer | SafeRaidToolTimeSeconds | Time needed to raid safe with tool |
+| Added | Integrer | SafeRaidToolCycles | Number of cycles needed to raid safe |
+| Added | Integrer | SafeRaidToolDamagePercent | Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished) |
+| Added | Boolean | CanRaidBarbedWire | If enabled, make barbed wire raidable |
+| Added | Array | BarbedWireRaidTools | List of tools allowed for raiding barbed wire |
+| Added | Integrer | BarbedWireRaidToolTimeSeconds | Time needed to raid barbed wire with tool |
+| Added | Integrer | BarbedWireRaidToolCycles | Number of cycles needed to raid barbed wire |
+| Added | Integrer | BarbedWireRaidToolDamagePercent | Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished) |
+| Added | Boolean | CanRaidLocksOnWalls | If enabled, make locks (both vanilla and Expansion) raidable on walls |
+| Added | Boolean | CanRaidLocksOnFences | If enabled, make locks (both vanilla and Expansion) raidable on fences |
+| Added | Boolean | CanRaidLocksOnTents | If enabled, make locks (both vanilla and Expansion) raidable on tents |
+| Added | Array | LockRaidTools | List of tools allowed for raiding locks |
+| Added | Integrer| LockOnWallRaidToolTimeSeconds | Time needed to raid lock on wall with tool |
+| Added | Integrer| LockOnFenceRaidToolTimeSeconds | Time needed to raid lock on fence with tool |
+| Added | Integrer| LockOnTentRaidToolTimeSeconds | Time needed to raid lock on tent with tool |
+| Added | Integrer| LockRaidToolCycles | Number of cycles needed to raid lock |
+| Added | Integrer | LockRaidToolDamagePercent | Total damage dealt to tool over time (100 = tool will be in ruined state after all cycles finished) |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-RaidSettings)
 
@@ -53,6 +53,6 @@ You need to add this setting. You can a setting by hand (manualy) or by deleting
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Bool | RememberCode | Should the player rememeber the code of the codelock even if he disconnect from the server |
+| Added | Boolean | RememberCode | Should the player rememeber the code of the codelock even if he disconnect from the server |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
