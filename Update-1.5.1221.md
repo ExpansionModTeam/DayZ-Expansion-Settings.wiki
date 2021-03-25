@@ -53,6 +53,7 @@ You need to add this setting. You can a setting by hand (manualy) or by deleting
 
 | Action | Type | Name | Description |
 |--|--|--|--|
+| Added | Integrer | CanAttachCodelock | 0 = only on expansion basebuilding / 1 = also on tents (and exp) / 2 = also on fence (and exp) / 3 = also on tents and fence (and exp) |
 | Added | Boolean | RememberCode | Should the player rememeber the code of the codelock even if he disconnect from the server |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
