@@ -49,7 +49,7 @@ To see the complete documentation about this file please [click on this link](ht
 
 ## BaseBuildingSettings.json
 
-You need to add this setting. You can a setting by hand (manualy) or by deleting/renaming the file. The server will recreate it on the next restart.
+You need to add this setting. You can add a setting by hand (manualy) or by deleting/renaming the file. The server will recreate it on the next restart.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
