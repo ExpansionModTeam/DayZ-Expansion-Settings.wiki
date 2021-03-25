@@ -12,7 +12,7 @@ AVAILABLE SOON
 
 ## Mission files
 
-Updated DeerIsle and Namalsk mission files.
+Updated Namalsk mission files.
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases/
 
