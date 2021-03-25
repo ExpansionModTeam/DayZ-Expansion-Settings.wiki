@@ -1,4 +1,4 @@
-### Please think to update your server settings after each updates !
+### Please remeber to update your server settings after each update!
 
 # Update 1.5.1223
 
