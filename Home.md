@@ -7,9 +7,10 @@
 ![table of contents](https://i.imgur.com/I0CimIG.png)
 
 ## [Latest STABLE Update (Update 1.5.1223 - DayZ 1.11 - Thursday, 25 March 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1223)
-## [Latest EXPERIMENTAL Update (Update 1.5.1223 - DayZ 1.11 - Thursday, 25 March 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1223)
+## [Latest EXPERIMENTAL Update (Update 1.5.1224 - DayZ 1.11 - Thursday, 02 April 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1224)
 
 ### Update Changes
+* [Update 1.5.1224 - DayZ 1.11 - Thursday, 02 April 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1224)
 * [Update 1.5.1223 - DayZ 1.11 - Thursday, 25 March 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1223)
 * [Update 1.5.1201 - DayZ 1.11 - Monday, 08 March 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1201)
 * [Update 1.5.1195 - DayZ 1.11 - Tuesday, 16 Febuary 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1195)
