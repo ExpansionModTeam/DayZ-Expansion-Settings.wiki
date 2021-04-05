@@ -22,7 +22,7 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 ## MapSettings.json
 
-You need to add this settings. You can a setting by hand (manualy) or by deleting/renaming the file. The server will recreate it on the next restart.
+You need to add this settings. You can add this setting by hand (manualy) or by deleting/renaming the file. The server will recreate it on the next restart.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
