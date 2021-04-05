@@ -30,7 +30,7 @@ You need to add this settings. You can add this setting by hand (manualy) or by 
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
 
-## BaseBuildingSettings.json
+## RaidSettings.json
 
 No changes needed, this setting already exist. However you now have more choices available !
 
@@ -38,4 +38,4 @@ No changes needed, this setting already exist. However you now have more choices
 |--|--|--|--|
 | Changed | Integrer | CanRaidLocksOnWalls | 0 = Disabled / 1 = make locks (both vanilla and Expansion) raidable on walls / 2 = only doors / 3 = only gates |
 
-To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-RaidSettings)
