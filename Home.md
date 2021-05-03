@@ -6,8 +6,8 @@
 
 ![table of contents](https://i.imgur.com/I0CimIG.png)
 
-## [Latest STABLE Update 1.5.1245 - DayZ 1.12 - Monday, 03 May 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1245)
-## [Latest EXPERIMENTAL Update 1.5.1245 - DayZ 1.12 - Monday, 03 May 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1245)
+## [Latest STABLE Update 1.5.1245 - DayZ 1.12 - Monday, 03 May 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1245)
+## [Latest EXPERIMENTAL Update 1.5.1245 - DayZ 1.12 - Monday, 03 May 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1245)
 
 ### Update Changes
 * [Update 1.5.1245 - DayZ 1.12 - Monday, 03 May 2021)](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.5.1245)
