@@ -1,5 +1,11 @@
 ### Please remeber to update your server settings after each update!
 
+This update is introducing new mods, please read this flowchart and update the required mods based on what you are using and will need
+
+![](https://cdn.discordapp.com/attachments/727960923532296303/875168896301281321/Dayz_Expansion_Setups.png)
+
+If you are using only the Vehicle Package, no new mods are required *
+
 # Update 1.6.0001
 
 You can download the server setting files from this link : 
