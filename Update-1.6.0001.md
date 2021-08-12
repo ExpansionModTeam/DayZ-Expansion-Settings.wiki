@@ -45,8 +45,8 @@ This settings has been added with this update. This changes allow server hosters
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | String | BuildZoneRequiredCustomMessage | The message the server will display to a player try to build outside a buildzone if `ZonesAreNoBuildZones` is set to 0 |
-| Added | Array | Zones | A list of zones for the build zone. |
+| Added | String | BuildZoneRequiredCustomMessage | The message the server will show to a player trying to build outside a buildzone if `ZonesAreNoBuildZones` is set to 0 |
+| Added | Array | Zones | A list of zones. |
 | Added | String | Zones => Name | The name of the zone |
 | Added | Vector | Zones => Center | The postion of the zone in a XYZ format |
 | Added | Float | Zones => Radius | The size of this zone in meters |
