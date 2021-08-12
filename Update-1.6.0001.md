@@ -73,36 +73,80 @@ The rules category saw a lot of changes, here is the new system
 | Added | String | RuleCategories => Rules => RuleText | This is where you will write your rule. |
 
 ```
-    "RuleCategories": [
-        {
-            "CategoryName": "General",
-            "Rules": [
-                {
-                    "RuleParagraph": "1.1.",
-                    "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo."
-                },
-                {
-                    "RuleParagraph": "1.2.",
-                    "RuleText": "We reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
-                }
-            ]
-        },
-        {
-            "CategoryName": "Memes",
-            "Rules": [
-                {
-                    "RuleParagraph": "A)",
-                    "RuleText": "No step on snek"
-                },
-                {
-                    "RuleParagraph": "B)",
-                    "RuleText": "Kiwis are fobidden."
-                }
-            ]
-        }
-    ],
+"RuleCategories": [
+    {
+        "CategoryName": "General",
+        "Rules": [
+            {
+                "RuleParagraph": "1.1.",
+                "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo."
+            },
+            {
+                "RuleParagraph": "1.2.",
+                "RuleText": "We reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+            }
+        ]
+    },
+    {
+        "CategoryName": "Memes",
+        "Rules": [
+            {
+                "RuleParagraph": "A)",
+                "RuleText": "No step on snek"
+            },
+            {
+                "RuleParagraph": "B)",
+                "RuleText": "Kiwis are fobidden."
+            }
+        ]
+    }
+],
 ```
 
+We have also added more options to display the server settings on the server info page.
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Array | SettingCategories | A list of categories listing settings to display|
+| Added | String | SettingCategories  => CategoryName | The name of the category |
+| Added | String | SettingCategories  => Settings | A list of settings to display |
+| Added | String | SettingCategories  => Settings => SettingTitle | The title of the setting. You can also set the "path" of a setting if a translation is already supported for this setting |
+| Added | String | SettingCategories  => Settings => SettingText | You can override the text displayed with this setting |
+| Added | String | SettingCategories  => Settings => SettingValue | You can override the value displayed with this setting |
+
+```
+"SettingCategories": [
+    {
+        "CategoryName": "Base-Building Settings",
+        "Settings": [
+            {
+                "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftVanillaBasebuilding",
+                "SettingText": "",
+                "SettingValue": ""
+            },
+            {
+                "SettingTitle": "Expansion.Settings.BaseBuilding.CanCraftExpansionBasebuilding",
+                "SettingText": "",
+                "SettingValue": ""
+            }
+        ]
+    },
+    {
+        "CategoryName": "Raid Settings",
+        "Settings": [
+            {
+                "SettingTitle": "Expansion.Settings.Raid.CanRaidSafes",
+                "SettingText": "",
+                "SettingValue": ""
+            }
+        ]
+    }
+]
+```
+
+
+| Action | Type | Name | Description |
+|--|--|--|--|
 | Added | String | NAME| DESCRIPTION |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
