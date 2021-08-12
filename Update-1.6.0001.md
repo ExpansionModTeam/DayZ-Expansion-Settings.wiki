@@ -12,7 +12,7 @@ UNAVAILABLE
 
 ## Mission files
 
-Added support to Takistan, updated Deerisle
+Added support to Takistan, updated Deerisle to 4.5
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Missions/releases/
 
@@ -53,12 +53,56 @@ To see the complete documentation about this file please [click on this link](ht
 
 ## BookSettings.json
 
-This file has been heavily modified.
+This file has been heavily modified. We recommend you to start from scratch for this file as we rebuilt from scratch this part of the mod to update the book to a more modern system and add new features to it as well.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Renamed | Boolean | EnableBook | now named "EnableBookMenu" |
-| Added | Boolean | NAME | DESCRIPTION |
+| Added | Boolean | CreateBookmarks | If enabled (1) bookmarks will be visible on the top of the book. You can disable it by putting it to 0 |
+| Added | Boolean | DisplayServerSettingsInServerInfoTab | If enabled (1) will display the server settings in the server into tab on the right page|
+
+The rules category saw a lot of changes, here is the new system
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Updated | Array | RuleCategories | This is not a new setting, but what's inside it is new |
+| Added | String | RuleCategories => CategoryName | Title of the category, for the first category can be about fairplay and the second category about basebuilding |
+| Added | Array | RuleCategories => Rules | A list of rules |
+| Added | String | RuleCategories => Rules => RuleParagraph | This will be displayed on the side of each rules. RuleParagraph RuleText. |
+| Added | String | RuleCategories => Rules => RuleText | This is where you will write your rule. |
+
+```
+    "RuleCategories": [
+        {
+            "CategoryName": "General",
+            "Rules": [
+                {
+                    "RuleParagraph": "1.1.",
+                    "RuleText": "Insults, discrimination, extremist and racist statements or texts are taboo."
+                },
+                {
+                    "RuleParagraph": "1.2.",
+                    "RuleText": "We reserve the right to exclude people from the server who share extremist or racist ideas or who clearly disturb the server harmony."
+                }
+            ]
+        },
+        {
+            "CategoryName": "Memes",
+            "Rules": [
+                {
+                    "RuleParagraph": "A)",
+                    "RuleText": "No step on snek"
+                },
+                {
+                    "RuleParagraph": "B)",
+                    "RuleText": "Kiwis are fobidden."
+                }
+            ]
+        }
+    ],
+```
+
+| Added | String | NAME| DESCRIPTION |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
