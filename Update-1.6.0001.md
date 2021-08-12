@@ -49,6 +49,28 @@ This settings has been added with this update. This changes allow server hosters
 | Added | String | Zones => CustomMessage | Custom message for this zone if conditions are not met (optional, uses default message if not set) |
 | Added | Boolean | ZonesAreNoBuildZones | If set to 1, this zones will not allow players to build. If set to 0, this zones will allow players to build within this areas |
 
+```json
+"Zones": [
+    {
+        "Name": "My awesome Zone",
+        "Center": [
+            1780.45,
+            65.1,
+            3452.89
+        ],
+        "Radius": 25.5,
+        "Items": [
+            "ExpansionSatchel",
+            "LandMineTrap",
+            "BearTrap"
+        ],
+        "IsWhitelist": 0,
+        "CustomMessage": "My custom message when you join this zone",
+        "ZonesAreNoBuildZones": 1
+    }
+],
+```
+
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
 
 ## BookSettings.json
