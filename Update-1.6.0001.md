@@ -144,9 +144,32 @@ We have also added more options to display the server settings on the server inf
 ]
 ```
 
+"ServerButtons" has been renamed to "Links" and it's config has been simplified a bit.
 
-| Action | Type | Name | Description |
-|--|--|--|--|
-| Added | String | NAME| DESCRIPTION |
+```
+{
+    "IconPath": "set:expansion_iconset image:icon_group",
+    "URL": "https://exp.thurston.pw",
+    "Tooltip": "Feedback",
+    "Color": -1
+},
+```
+
+will now be
+
+```
+{
+    "Name": "Feedback",
+    "URL": "https://exp.thurston.pw/",
+    "IconName": "Forums",
+    "IconColor": -14473430
+},
+```
+
+| Action | Name | New Name |
+|--|--|--|
+| Renamed | IconPath | IconName |
+| Renamed | Tooltip | Name |
+| Renamed | Color | IconColor |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
