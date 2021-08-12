@@ -146,6 +146,12 @@ We have also added more options to display the server settings on the server inf
 
 "ServerButtons" has been renamed to "Links" and it's config has been simplified a bit.
 
+| Action | Name | New Name |
+|--|--|--|
+| Renamed | IconPath | IconName |
+| Renamed | Tooltip | Name |
+| Renamed | Color | IconColor |
+
 ```
 {
     "IconPath": "set:expansion_iconset image:icon_group",
@@ -166,10 +172,10 @@ will now be
 },
 ```
 
-| Action | Name | New Name |
-|--|--|--|
-| Renamed | IconPath | IconName |
-| Renamed | Tooltip | Name |
-| Renamed | Color | IconColor |
+ServerSections also saw some changes, they are not as major as some of the changes we presented you with this file. But they are still worth mentionning
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Array | SettingCategories | A list of categories listing settings to display|
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
