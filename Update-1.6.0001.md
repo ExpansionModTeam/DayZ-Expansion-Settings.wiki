@@ -72,7 +72,7 @@ The rules category saw a lot of changes, here is the new system
 | Added | String | RuleCategories => Rules => RuleParagraph | This will be displayed on the side of each rules. RuleParagraph RuleText. |
 | Added | String | RuleCategories => Rules => RuleText | This is where you will write your rule. |
 
-```
+```json
 "RuleCategories": [
     {
         "CategoryName": "General",
@@ -114,7 +114,7 @@ We have also added more options to display the server settings on the server inf
 | Added | String | SettingCategories  => Settings => SettingText | You can override the text displayed with this setting |
 | Added | String | SettingCategories  => Settings => SettingValue | You can override the value displayed with this setting |
 
-```
+```json
 "SettingCategories": [
     {
         "CategoryName": "Base-Building Settings",
@@ -152,7 +152,7 @@ We have also added more options to display the server settings on the server inf
 | Renamed | Tooltip | Name |
 | Renamed | Color | IconColor |
 
-```
+```json
 {
     "IconPath": "set:expansion_iconset image:icon_group",
     "URL": "https://exp.thurston.pw",
@@ -163,7 +163,7 @@ We have also added more options to display the server settings on the server inf
 
 will now be
 
-```
+```json
 {
     "Name": "Feedback",
     "URL": "https://exp.thurston.pw/",
@@ -181,7 +181,7 @@ ServerSections also got revamped to a new system allowing more customisations.
 | Added | Array | Descriptions => Descriptions | A list of Text to allow to display more than one paragraph for a single category |
 | Added | String | Descriptions => Descriptions => DescriptionText | Your text, you could describe your server, the lore, maybe a futur event maybe ? |
 
-```
+```json
 "Descriptions": [
     {
         "CategoryName": "General Info",
