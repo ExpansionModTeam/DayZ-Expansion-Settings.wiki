@@ -20,12 +20,25 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 # Server Settings
 
+## AirdropSettings.json
+
+This file only has one new setting and is a great moment for us to present you a new system we are implementing into our settings system. This setting will now be included by default in all our files and will allow a better transition between updates when a setting is modified, added, removed or updated.
+
+Do not touch this specific setting unless if you know what you are doing !
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings)
+
 ## BaseBuildingSettings.json
 
 This settings has been added with this update. This changes allow server hosters to add zones preventing players to build or on the opposite, only allow them to build in this areas.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Added | String | BuildZoneRequiredCustomMessage | The message the server will display to a player try to build within a buildzone |
 | Added | Array | Zones | A list of zones for the build zone. |
 | Added | String | Zones => Name | The name of the zone |
@@ -40,10 +53,12 @@ To see the complete documentation about this file please [click on this link](ht
 
 ## BookSettings.json
 
-This settings has been added with this update. 
+This file has been heavily modified.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Renamed | Boolean | EnableBook | now named "EnableBookMenu" |
 | Added | Boolean | NAME | DESCRIPTION |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
