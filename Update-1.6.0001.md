@@ -8,7 +8,7 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Settings
 
 You can see all the changes in the server settings with this link: 
 
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/commit/f8156c0fa2325f95cd473318848204ec9e648c2e
+UNAVAILABLE
 
 ## Mission files
 
