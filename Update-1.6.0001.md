@@ -205,4 +205,34 @@ ServerSections also got revamped to a new system allowing more customisations.
 ],
 ```
 
+And finally for the booksettings, the last major change ! And this is a new addition ! We are happy to present your the Crafting tab, a section allowing you to display all the craft you want to the eyes of your players.
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Array | CraftingCategories | Contains all the craft categories |
+| Added | String | CraftingCategories => CategoryName | The name of the category |
+| Added | Array | CraftingCategories => Results | A list of crafted items, you need to write down their classname |
+
+```json
+"CraftingCategories": [
+    {
+        "CategoryName": "The three must know crafts",
+        "Results": [
+            "fireplace",
+            "splint",
+            "improvisedsuppressor"
+        ]
+    },
+    {
+        "CategoryName": "Fishing",
+        "Results": [
+            "bait",
+            "bonebait",
+            "bonehook",
+            "improvisedfishingrod"
+        ]
+    }
+]
+```
+
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
