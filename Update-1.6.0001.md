@@ -45,7 +45,7 @@ This settings has been added with this update. This changes allow server hosters
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | String | BuildZoneRequiredCustomMessage | The message the server will display to a player try to build within a buildzone |
+| Added | String | BuildZoneRequiredCustomMessage | The message the server will display to a player try to build outside a buildzone if `ZonesAreNoBuildZones` is set to 0 |
 | Added | Array | Zones | A list of zones for the build zone. |
 | Added | String | Zones => Name | The name of the zone |
 | Added | Vector | Zones => Center | The postion of the zone in a XYZ format |
@@ -53,7 +53,7 @@ This settings has been added with this update. This changes allow server hosters
 | Added | Array | Zones => Items | A list of classnames whitelisted or blacklisted in this zone. |
 | Added | Boolean | Zones => IsWhitelist | If set to 1, the list of items is a whitelist, meaning you can only place the listed items. If set to 0, it's a blacklist, meaning you can place all items **except** the listed items |
 | Added | String | Zones => CustomMessage | Custom message for this zone if conditions are not met (optional, uses default message if not set) |
-| Added | Boolean | ZonesAreNoBuildZones | If set to 1, this zones will not allow players to build. If set to 0, this zones will allow players to build within this areas |
+| Added | Boolean | ZonesAreNoBuildZones | If set to 1, players will not be able to build within the configured zones ("no build zones"). If set to 0, players will only be able to build within the configured zones ("build zones") |
 
 ```json
 "Zones": [
