@@ -263,6 +263,8 @@ And finally for the booksettings, the last major change ! And this is a new addi
 ]
 ```
 
+If you add a crafting category with empty results (`[]`), then that will receive **all** recipes that are not already part of another category.
+
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
 
 ## DebugSettings.json
