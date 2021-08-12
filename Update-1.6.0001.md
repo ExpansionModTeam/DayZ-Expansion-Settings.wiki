@@ -172,10 +172,37 @@ will now be
 },
 ```
 
-ServerSections also saw some changes, they are not as major as some of the changes we presented you with this file. But they are still worth mentionning
+ServerSections also got revamped to a new system allowing more customisations.
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Array | SettingCategories | A list of categories listing settings to display|
+| Added | Array | Descriptions | Contains your paragraph categories |
+| Added | String | Descriptions => CategoryName | The title of your paragraph |
+| Added | Array | Descriptions => Descriptions | A list of Text to allow to display more than one paragraph for a single category |
+| Added | String | Descriptions => Descriptions => DescriptionText | Your text, you could describe your server, the lore, maybe a futur event maybe ? |
+
+```
+"Descriptions": [
+    {
+        "CategoryName": "General Info",
+        "Descriptions": [
+            {
+                "DescriptionText": "My Text"
+            },
+            {
+                "DescriptionText": "My Text"
+            }
+        ]
+    },
+    {
+        "CategoryName": "Mod Info",
+        "Descriptions": [
+            {
+                "DescriptionText": "My Text"
+            }
+        ]
+    }
+],
+```
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
