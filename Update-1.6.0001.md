@@ -50,8 +50,8 @@ This settings has been added with this update. This changes allow server hosters
 | Added | String | Zones => Name | The name of the zone |
 | Added | Vector | Zones => Center | The postion of the zone in a XYZ format |
 | Added | Float | Zones => Radius | The size of this zone in meters |
-| Added | Array | Zones => Items | A list of classnames allowed to be used while in this zone. Only used if IsWhitelist is enabled (set to 1) |
-| Added | Boolean | Zones => IsWhitelist | Required to be set to 1 if you wish to use the list of items. If not, set it to 0 to disable it |
+| Added | Array | Zones => Items | A list of classnames allowed to be whitelisted or blacklisted in this zone. |
+| Added | Boolean | Zones => IsWhitelist | If set to 1, the list of items is a whitelist, meaning you can only place the listed items. If set to 0, it's a blacklist, meaning you can place all items **except** the listed items |
 | Added | String | Zones => CustomMessage | Custom message for this zone if conditions are not met (optional, uses default message if not set) |
 | Added | Boolean | ZonesAreNoBuildZones | If set to 1, this zones will not allow players to build. If set to 0, this zones will allow players to build within this areas |
 
@@ -71,10 +71,10 @@ This settings has been added with this update. This changes allow server hosters
             "BearTrap"
         ],
         "IsWhitelist": 0,
-        "CustomMessage": "My custom message when you join this zone",
-        "ZonesAreNoBuildZones": 1
+        "CustomMessage": "My custom message when you join this zone"
     }
 ],
+"ZonesAreNoBuildZones": 1,
 ```
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BaseBuildingSettings)
