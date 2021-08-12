@@ -258,3 +258,65 @@ And finally for the booksettings, the last major change ! And this is a new addi
 ```
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-BookSettings)
+
+## DebugSettings.json
+
+Do not touch this specific setting unless if you know what you are doing !
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DebugSettings)
+
+## GeneralSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integrer | SystemChatColor | Chat color of the System side chat |
+| Added | Integrer | AdminChatColor | Chat color of the Admin side chat |
+| Added | Integrer | GlobalChatColor | Chat color of the Global side chat |
+| Added | Integrer | DirectChatColor | Chat color of the Direct (local) side chat |
+| Added | Integrer | TransportChatColor | Chat color of the Transport (when in a vehicle) side chat |
+| Added | Integrer | PartyChatColor | Chat color of the Party side chat |
+| Added | Integrer | TransmitterChatColor | Chat color of the Transmitter (PE announcer) side chat |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
+
+## LogsSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Boolean | Safezone | DESCRIPTION |
+| Added | Boolean | VehicleCarKey | DESCRIPTION |
+| Added | Boolean | VehicleTowing | DESCRIPTION |
+| Added | Boolean | VehicleLockPicking | DESCRIPTION |
+| Added | Boolean | BaseBuildingRaiding | DESCRIPTION |
+| Added | Boolean | CodeLockRaiding | DESCRIPTION |
+| Added | Boolean | Territory | DESCRIPTION |
+| Added | Boolean | Killfeed | DESCRIPTION |
+| Added | Boolean | Party | DESCRIPTION |
+| Added | Boolean | Chat | DESCRIPTION |
+| Added | Boolean | AdminTools | DESCRIPTION |
+| Added | Boolean | SpawnSelection | DESCRIPTION |
+| Added | Boolean | MissionAirdrop | DESCRIPTION |
+| Added | Boolean | Market | DESCRIPTION |
+| Added | Boolean | ATM | DESCRIPTION |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-LogsSettings)
+
+## MapSettings.json
+
+Do not touch this specific setting unless if you know what you are doing !
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Boolean | EnableHUDCompass | DESCRIPTION |
+| Added | Boolean | NeedCompassItemForHUDCompass | DESCRIPTION |
+| Added | Boolean | NeedGPSItemForHUDCompass | DESCRIPTION |
+| Added | Integrer | CompassColor | DESCRIPTION |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
