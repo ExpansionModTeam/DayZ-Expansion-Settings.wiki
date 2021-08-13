@@ -355,16 +355,11 @@ The starting gear settings have been changed so you can set also the quantity on
         "UpperGear": [
             {
                 "ClassName": "Rag",
-                "Quantity": 1,
+                "Quantity": 4,
                 "Attachments": []
             },
             {
                 "ClassName": "StoneKnife",
-                "Quantity": 1,
-                "Attachments": []
-            },
-            {
-                "ClassName": "Apple",
                 "Quantity": 1,
                 "Attachments": []
             }
@@ -372,24 +367,12 @@ The starting gear settings have been changed so you can set also the quantity on
         "PantsGear": [],
         "BackpackGear": [
             {
-                "ClassName": "SpaghettiCan",
+                "ClassName": "AKM",
                 "Quantity": 1,
-                "Attachments": []
-            },
-            {
-                "ClassName": "BakedBeansCan",
-                "Quantity": 1,
-                "Attachments": []
-            },
-            {
-                "ClassName": "Chemlight_White",
-                "Quantity": 1,
-                "Attachments": []
-            },
-            {
-                "ClassName": "ExpansionGoldBar",
-                "Quantity": 3,
-                "Attachments": []
+                "Attachments": [
+                    "AK_PlasticBttstck",
+                    "AK_PlasticHndgrd"
+                ]
             }
         ],
         "VestGear": [],
