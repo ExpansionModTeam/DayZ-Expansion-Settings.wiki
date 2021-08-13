@@ -495,3 +495,74 @@ Do not touch this specific setting unless if you know what you are doing !
 | Added | Integer | CompassColor | DESCRIPTION |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
+
+## SpawnSettings.json
+
+The starting gear settings have been changed so you can set also the quantity on spawned items now:
+
+```json
+"StartingGear": {
+        "EnableStartingGear": 1,
+        "UseUpperGear": 1,
+        "UsePantsGear": 0,
+        "UseBackpackGear": 1,
+        "UseVestGear": 0,
+        "UsePrimaryWeapon": 0,
+        "UseSecondaryWeapon": 0,
+        "ApplyEnergySources": 1,
+        "SetRandomHealth": 1,
+        "UpperGear": [
+            {
+                "ClassName": "Rag",
+                "Quantity": 1,
+                "Attachments": []
+            },
+            {
+                "ClassName": "StoneKnife",
+                "Quantity": 1,
+                "Attachments": []
+            },
+            {
+                "ClassName": "Apple",
+                "Quantity": 1,
+                "Attachments": []
+            }
+        ],
+        "PantsGear": [],
+        "BackpackGear": [
+            {
+                "ClassName": "SpaghettiCan",
+                "Quantity": 1,
+                "Attachments": []
+            },
+            {
+                "ClassName": "BakedBeansCan",
+                "Quantity": 1,
+                "Attachments": []
+            },
+            {
+                "ClassName": "Chemlight_White",
+                "Quantity": 1,
+                "Attachments": []
+            },
+            {
+                "ClassName": "ExpansionGoldBar",
+                "Quantity": 3,
+                "Attachments": []
+            }
+        ],
+        "VestGear": [],
+        "PrimaryWeapon": {},
+        "SecondaryWeapon": {}
+    },
+```
+
+
+Do not touch this specific setting unless if you know what you are doing !
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer| SpawnHealthValue| (Max: 100) Player health with that a new player character starts |
+| Added | Integer| SpawnEnergyValue| (Max: 7500) Player energy level with that a new player character starts |
+| Added | Integer| SpawnWaterValue| (Max: 5000) Player water level with that a new player character starts |
