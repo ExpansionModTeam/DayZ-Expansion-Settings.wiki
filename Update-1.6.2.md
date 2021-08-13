@@ -1,4 +1,4 @@
-### Please remeber to update your server settings after each update!
+### Please remember to update your server settings after each update!
 
 This update is introducing new mods, please read this flowchart and update the required mods based on what you are using and will need
 
@@ -6,7 +6,7 @@ This update is introducing new mods, please read this flowchart and update the r
 
 If you are using only the Vehicle Package, no new mods are required *
 
-# Update 1.6.0001
+# Update 1.6.2
 
 You can download the server setting files from this link : 
 
@@ -34,7 +34,7 @@ Do not touch this specific setting unless if you know what you are doing !
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-AirdropSettings)
 
@@ -44,11 +44,11 @@ This settings has been added with this update. This changes allow server hosters
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Added | String | BuildZoneRequiredCustomMessage | The message the server will show to a player trying to build outside a buildzone if `ZonesAreNoBuildZones` is set to 0 |
 | Added | Array | Zones | A list of zones. |
 | Added | String | Zones => Name | The name of the zone |
-| Added | Vector | Zones => Center | The postion of the zone in a XYZ format |
+| Added | Vector | Zones => Center | The position of the zone in a XYZ format |
 | Added | Float | Zones => Radius | The size of this zone in meters |
 | Added | Array | Zones => Items | A list of classnames whitelisted or blacklisted in this zone. |
 | Added | Boolean | Zones => IsWhitelist | If set to 1, the list of items is a whitelist, meaning you can only place the listed items. If set to 0, it's a blacklist, meaning you can place all items **except** the listed items |
@@ -85,7 +85,7 @@ This file has been heavily modified. We recommend you to start from scratch for 
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Renamed | Boolean | EnableBook | now named "EnableBookMenu" |
 | Added | Boolean | CreateBookmarks | If enabled (1) bookmarks will be visible on the top of the book. You can disable it by putting it to 0 |
 | Added | Boolean | DisplayServerSettingsInServerInfoTab | If enabled (1) will display the server settings in the server into tab on the right page|
@@ -273,7 +273,7 @@ Do not touch this specific setting unless if you know what you are doing !
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-DebugSettings)
 
@@ -281,14 +281,14 @@ To see the complete documentation about this file please [click on this link](ht
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | Integrer | SystemChatColor | Chat color of the System side chat |
-| Added | Integrer | AdminChatColor | Chat color of the Admin side chat |
-| Added | Integrer | GlobalChatColor | Chat color of the Global side chat |
-| Added | Integrer | DirectChatColor | Chat color of the Direct (local) side chat |
-| Added | Integrer | TransportChatColor | Chat color of the Transport (when in a vehicle) side chat |
-| Added | Integrer | PartyChatColor | Chat color of the Party side chat |
-| Added | Integrer | TransmitterChatColor | Chat color of the Transmitter (PE announcer) side chat |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | SystemChatColor | Chat color of the System side chat |
+| Added | Integer | AdminChatColor | Chat color of the Admin side chat |
+| Added | Integer | GlobalChatColor | Chat color of the Global side chat |
+| Added | Integer | DirectChatColor | Chat color of the Direct (local) side chat |
+| Added | Integer | TransportChatColor | Chat color of the Transport (when in a vehicle) side chat |
+| Added | Integer | PartyChatColor | Chat color of the Party side chat |
+| Added | Integer | TransmitterChatColor | Chat color of the Transmitter (PE announcer) side chat |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
 
@@ -296,7 +296,7 @@ To see the complete documentation about this file please [click on this link](ht
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Added | Boolean | Safezone | DESCRIPTION |
 | Added | Boolean | VehicleCarKey | DESCRIPTION |
 | Added | Boolean | VehicleTowing | DESCRIPTION |
@@ -321,10 +321,10 @@ Do not touch this specific setting unless if you know what you are doing !
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
 | Added | Boolean | EnableHUDCompass | DESCRIPTION |
 | Added | Boolean | NeedCompassItemForHUDCompass | DESCRIPTION |
 | Added | Boolean | NeedGPSItemForHUDCompass | DESCRIPTION |
-| Added | Integrer | CompassColor | DESCRIPTION |
+| Added | Integer | CompassColor | DESCRIPTION |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
