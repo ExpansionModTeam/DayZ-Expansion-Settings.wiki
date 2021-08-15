@@ -330,6 +330,23 @@ Do not touch this specific setting unless if you know what you are doing !
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
 
+## SocialMediaSettings.json
+
+This new file will allow you to keep in one single place all the social links so you don't have to enter the same links over and over again everywhere.
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
+| Added | String | Discord | The link of your discord server |
+| Added | String | Homepage | The link of your website |
+| Added | String | Forums | The link of your forum |
+| Added | String | YouTube | The link of your youtube channel |
+| Added | String | Steam | The link of your steam page |
+| Added | String | Twitter | The link of your twitter account |
+| Added | String | Guilded | The link of your guilded page |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SocialMediaSettings)
+
 ## SpawnSettings.json
 
 The starting gear settings have been changed so you can set also the quantity on spawned items now
