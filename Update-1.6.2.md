@@ -298,21 +298,21 @@ To see the complete documentation about this file please [click on this link](ht
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | Boolean | Safezone | DESCRIPTION |
-| Added | Boolean | VehicleCarKey | DESCRIPTION |
-| Added | Boolean | VehicleTowing | DESCRIPTION |
-| Added | Boolean | VehicleLockPicking | DESCRIPTION |
-| Added | Boolean | BaseBuildingRaiding | DESCRIPTION |
-| Added | Boolean | CodeLockRaiding | DESCRIPTION |
-| Added | Boolean | Territory | DESCRIPTION |
-| Added | Boolean | Killfeed | DESCRIPTION |
-| Added | Boolean | Party | DESCRIPTION |
-| Added | Boolean | Chat | DESCRIPTION |
-| Added | Boolean | AdminTools | DESCRIPTION |
-| Added | Boolean | SpawnSelection | DESCRIPTION |
-| Added | Boolean | MissionAirdrop | DESCRIPTION |
-| Added | Boolean | Market | DESCRIPTION |
-| Added | Boolean | ATM | DESCRIPTION |
+| Added | Boolean | Safezone | If enabled (1), getting in a safezone or leaving a safezone will be logged |
+| Added | Boolean | VehicleCarKey | If enabled (1), Pairing, unlocking, locking a vehicle will be logged |
+| Added | Boolean | VehicleTowing | If enabled (1), towing a vehicle will be logged |
+| Added | Boolean | VehicleLockPicking | If enabled (1), trying to lockpick will be logged |
+| Added | Boolean | BaseBuildingRaiding | If enabled (1), damaging a basebuilding element or a safe will be logged |
+| Added | Boolean | CodeLockRaiding | If enabled (1), damaging a codelock will be logged |
+| Added | Boolean | Territory | If enabled (1), creating a territory, invinting someone will be logged |
+| Added | Boolean | Killfeed | If enabled (1), any deaths will be logged |
+| Added | Boolean | Party | If enabled (1), creating a party and invinting someone will be logged |
+| Added | Boolean | Chat | If enabled (1), any messages on the chat will be logged |
+| Added | Boolean | AdminTools | If enabled (1), Any admin actions with special expansion tools will be logged (admincarkey, admin hammer, ...) |
+| Added | Boolean | SpawnSelection | If enabled (1), will create a log when a player will spawn |
+| Added | Boolean | MissionAirdrop | If enabled (1), will create a log about airdrops |
+| Added | Boolean | Market | If enabled (1), will create logs about player transactions with the market |
+| Added | Boolean | ATM | If enabled (1), will create logs about player transactions with the ATM |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-LogsSettings)
 
