@@ -323,10 +323,10 @@ Do not touch this specific setting unless if you know what you are doing !
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | Boolean | EnableHUDCompass | DESCRIPTION |
-| Added | Boolean | NeedCompassItemForHUDCompass | DESCRIPTION |
-| Added | Boolean | NeedGPSItemForHUDCompass | DESCRIPTION |
-| Added | Integer | CompassColor | DESCRIPTION |
+| Added | Boolean | EnableHUDCompass | If enabled (1), the player will have a compass UI on the top of his screen |
+| Added | Boolean | NeedCompassItemForHUDCompass | If enabled (1) the player will need a compass to see this UI |
+| Added | Boolean | NeedGPSItemForHUDCompass |  If enabled (1) the player will need a GPS to see this UI |
+| Added | Integer | CompassColor | You can enter a color code here to change the color of the compass UI for all the players on your server |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MapSettings)
 
@@ -337,9 +337,9 @@ The starting gear settings have been changed so you can set also the quantity on
 | Action | Type | Name | Description |
 |--|--|--|--|
 | Added | Integer | m_Version | This setting is used to tell the mod what version each files are running with and what is needed to be updated/added/removed |
-| Added | Integer| SpawnHealthValue| (Max: 100) Player health with that a new player character starts |
-| Added | Integer| SpawnEnergyValue| (Max: 7500) Player energy level with that a new player character starts |
-| Added | Integer| SpawnWaterValue| (Max: 5000) Player water level with that a new player character starts |
+| Added | String | GearSlot (e.g. UpperGear) => ClassName | The classname you want to spawn |
+| Added | Integer | GearSlot (e.g. UpperGear) => Quantity | The Quantity can be how full a bottle is, how many bullets, how many rags. It's meant for items with a quantity or a liquid. By default keep it to 1 if it doesn't have a quantity. |
+| Added | Array | GearSlot (e.g. UpperGear) => Attachments | A list of classnames to spawn on the item as attachments |
 
 ```json
 "StartingGear": {
@@ -380,3 +380,13 @@ The starting gear settings have been changed so you can set also the quantity on
         "SecondaryWeapon": {}
     },
 ```
+
+And at the end of your file you will see this three new settings allowing you to choose how well feed and healthy the player will be when he will spawn.
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integer| SpawnHealthValue| (Max: 100) Player health with that a new player character starts |
+| Added | Integer| SpawnEnergyValue| (Max: 7500) Player energy level with that a new player character starts |
+| Added | Integer| SpawnWaterValue| (Max: 5000) Player water level with that a new player character starts |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SpawnSettings)
