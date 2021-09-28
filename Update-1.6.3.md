@@ -1,10 +1,10 @@
-### Please remember to update your server settings after each update!
+### Please remember to review your server settings after each update!
 
-This update is introducing new mods, please read this flowchart and update the required mods based on what you are using and will need
+This update is introducing a new mod: DayZ-Expansion-NameTags, this mod is also included inside the Bundle.
+
+Please read this flowchart and update the required mods based on what you are using and will need:
 
 ![](https://cdn.discordapp.com/attachments/523890175563137037/892388758622707782/DayZ-Expansion-Infographic.png)
-
-New mod: DayZ-Expansion-NameTags, this mod is also included inside the Bundle
 
 # Update 1.6.3
 
