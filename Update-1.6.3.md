@@ -1,6 +1,6 @@
 ### Please remember to review your server settings after each update!
 
-This update is introducing a new mod: DayZ-Expansion-NameTags, this mod is also included inside the Bundle.
+This update is **introducing** a **new** mod: **DayZ-Expansion-Name-Tags**, this mod is also included inside the Bundle.
 
 Please read this flowchart and update the required mods based on what you are using and will need:
 
