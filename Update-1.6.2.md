@@ -2,7 +2,7 @@
 
 This update is introducing new mods, please read this flowchart and update the required mods based on what you are using and will need
 
-![](https://cdn.discordapp.com/attachments/727960923532296303/875168896301281321/Dayz_Expansion_Setups.png)
+![](https://cdn.discordapp.com/attachments/523890175563137037/892388758622707782/DayZ-Expansion-Infographic.png)
 
 If you are using only the Vehicle Package, no new mods are required *
 
