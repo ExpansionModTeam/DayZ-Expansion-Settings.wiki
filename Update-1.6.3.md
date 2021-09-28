@@ -64,13 +64,29 @@ This new file will allow you to keep in one single place all the social links so
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-NameTagsSettings)
 
-## SafeZoneSettings.json
+## SpawnSettings.json
+
+**No changes required**
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Boolean | DisableVehicleDamageInSafeZone | If set to 1 (enabled), vehicles won't take any damages while in a safezone. |
-| Added | Boolean | EnableForceSZCleanup | If set to 1 (enabled), All the items left on the ground will be removed. |
-| Added | Integrer | ForceSZCleanupInterval | How often the cleanup will be done (in milliseconds). |
-| Added | Float | ItemLifetimeInSafeZone | The lifetime of the items spawning in the safezone (in seconds) |
+| Updated | Integrer -> Float | SpawnHealthValue | This setting can now go beyond the 0 |
+| Updated | Integrer -> Float | SpawnEnergyValue | This setting can now go beyond the 0 |
+| Updated | Integrer -> Float | SpawnWaterValue | This setting can now go beyond the 0 |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SafeZoneSettings)
+
+## VehicleSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | PlacePlayerOnGroundOnReconnectInVehicle | 0 = disabled, 1 = Always, 2 = Only on server restarts. If the player crash (or server crash). Should the player be placed on the ground ? |
+| Added | Bool | RevvingOverMaxRPMRuinsEngineInstantly | If set to 1 (enabled), going beyond the max RPM (at the end of the RED) will destroy the engine of the vehicle. |
+| Added | Array | VehiclesConfig | A list of vehicles config |
+| Added | String | VehiclesConfig -> ClassName | The classname of the vehicle (can also be the base class) |
+| Added | String | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
+| Added | String | VehiclesConfig -> Weight | The weight of the car. Currently used to decide if a vehicle can or cannot tow |
+
+if a vehicle is not configured in `"VehiclesConfig"`, the game will get this data by itself from the mod it's from.
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-VehicleSettings)
