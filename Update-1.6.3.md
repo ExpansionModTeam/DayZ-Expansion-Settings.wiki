@@ -81,7 +81,7 @@ To see the complete documentation about this file please [click on this link](ht
 | Updated | Integrer -> Float | SpawnEnergyValue | This setting can now support commas (0.1 for example) |
 | Updated | Integrer -> Float | SpawnWaterValue | This setting can now support commas (0.1 for example) |
 
-To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SafeZoneSettings)
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SpawnSettings)
 
 ## VehicleSettings.json
 
