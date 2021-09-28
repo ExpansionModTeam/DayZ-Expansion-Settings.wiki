@@ -41,7 +41,7 @@ To see the complete documentation about this file please [click on this link](ht
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Added | Integrer | NetworkBatchSize | How heavy each packets will be sent. |
+| Added | Integrer | NetworkBatchSize | How big each packets will be |
 | Added | Float | MaxVehicleDistanceToTrader | The max distance before the trader won't detect your vehicle (for selling) |
 | Added | Float | MaxLargeVehicleDistanceToTrader | The max distance before the trader won't detect your large vehicle (for selling) |
 | Added | Array | LargeVehicles | A list of large vehicles. Used by the market vehicle spawning/selling logic |
