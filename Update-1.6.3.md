@@ -82,7 +82,7 @@ To see the complete documentation about this file please [click on this link](ht
 |--|--|--|--|
 | Added | Integrer | PlacePlayerOnGroundOnReconnectInVehicle | 0 = disabled, 1 = Always, 2 = Only on server restarts. If the player crash (or server crash). Should the player be placed on the ground ? |
 | Added | Bool | RevvingOverMaxRPMRuinsEngineInstantly | If set to 1 (enabled), going beyond the max RPM (at the end of the RED) will destroy the engine of the vehicle. |
-| Added | Array | VehiclesConfig | A list of vehicles config |
+| Added | Array | VehiclesConfig | A list of vehicles config (see example bellow) |
 | Added | String | VehiclesConfig -> ClassName | The classname of the vehicle (can also be the base class) |
 | Added | String | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
 | Added | String | VehiclesConfig -> Weight | The weight of the car. Currently used to decide if a vehicle can or cannot tow |
