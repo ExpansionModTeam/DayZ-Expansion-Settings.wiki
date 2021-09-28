@@ -12,10 +12,6 @@ You can download the server setting files from this link :
 
 https://github.com/ExpansionModTeam/DayZ-Expansion-Settings
 
-You can see all the changes in the server settings with this link: 
-
-https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/commit/dc650aeda9cd5367c046fb8cd767761b199ffc73
-
 ## Mission files
 
 - Updated ChernarusPlus and Livonia missions (dayz 1.14)
