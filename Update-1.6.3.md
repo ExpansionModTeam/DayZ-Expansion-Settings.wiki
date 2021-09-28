@@ -28,6 +28,27 @@ https://github.com/ExpansionModTeam/DayZ-Expansion-Missions
 
 # Server Settings
 
+## GeneralSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Removed | Boolean | EnablePlayerTags | Moved to NameTagsSettings |
+| Removed | Integrer | PlayerTagViewRange | Moved to NameTagsSettings |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-GeneralSettings)
+
+## MarketSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Integrer | NetworkBatchSize | How heavy each packets will be sent. |
+| Added | Float | MaxVehicleDistanceToTrader | The max distance before the trader won't detect your vehicle (for selling) |
+| Added | Float | MaxLargeVehicleDistanceToTrader | The max distance before the trader won't detect your large vehicle (for selling) |
+| Added | Array | LargeVehicles | A list of large vehicles. Used by the market vehicle spawning/selling logic |
+| Renamed | Vector | Direction -> Orientation | Renamed Direction to Orientation. It should be easier to understand this part for new users. |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-MarketSettings)
+
 ## NameTagsSettings.json
 
 This new file will allow you to keep in one single place all the social links so you don't have to enter the same links over and over again everywhere.
@@ -42,3 +63,14 @@ This new file will allow you to keep in one single place all the social links so
 | Added | Boolean | ShowPlayerTagsInTerritories | Should you allow players to see the nametags of others while inside a territory |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-NameTagsSettings)
+
+## SafeZoneSettings.json
+
+| Action | Type | Name | Description |
+|--|--|--|--|
+| Added | Boolean | DisableVehicleDamageInSafeZone | If set to 1 (enabled), vehicles won't take any damages while in a safezone. |
+| Added | Boolean | EnableForceSZCleanup | If set to 1 (enabled), All the items left on the ground will be removed. |
+| Added | Integrer | ForceSZCleanupInterval | How often the cleanup will be done (in milliseconds). |
+| Added | Float | ItemLifetimeInSafeZone | The lifetime of the items spawning in the safezone (in seconds) |
+
+To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SafeZoneSettings)
