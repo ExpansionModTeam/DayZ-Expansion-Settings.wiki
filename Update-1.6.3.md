@@ -70,9 +70,9 @@ To see the complete documentation about this file please [click on this link](ht
 
 | Action | Type | Name | Description |
 |--|--|--|--|
-| Updated | Integrer -> Float | SpawnHealthValue | This setting can now go beyond the 0 |
-| Updated | Integrer -> Float | SpawnEnergyValue | This setting can now go beyond the 0 |
-| Updated | Integrer -> Float | SpawnWaterValue | This setting can now go beyond the 0 |
+| Updated | Integrer -> Float | SpawnHealthValue | This setting can now support commas (0.1 for example) |
+| Updated | Integrer -> Float | SpawnEnergyValue | This setting can now support commas (0.1 for example) |
+| Updated | Integrer -> Float | SpawnWaterValue | This setting can now support commas (0.1 for example) |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SafeZoneSettings)
 
