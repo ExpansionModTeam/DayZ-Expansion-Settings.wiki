@@ -87,6 +87,15 @@ To see the complete documentation about this file please [click on this link](ht
 | Added | String | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
 | Added | String | VehiclesConfig -> Weight | The weight of the car. Currently used to decide if a vehicle can or cannot tow |
 
+```c
+"VehiclesConfig": [
+    {
+        "ClassName": "OffroadHatchback",
+        "CanPlayerAttach": 0,
+        "Weight": 1150.0
+    },
+```
+
 if a vehicle is not configured in `"VehiclesConfig"`, the game will get this data by itself from the mod it's from.
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-VehicleSettings)
