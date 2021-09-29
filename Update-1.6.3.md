@@ -67,7 +67,7 @@ To see the complete documentation about this file please [click on this link](ht
 | Added | Boolean | DisableVehicleDamageInSafeZone | If set to 1 (enabled), vehicles cannot take damages while in a safezone |
 | Added | Integrer | EnableForceSZCleanup | If set to 1 (enabled) the safezones will remove items from the ground |
 | Added | String | ForceSZCleanupInterval | Cleanup internval of all items in safezones (in milliseconds) |
-| Added | Boolean | ItemLifetimeInSafeZone | Lifetime of the items spawning in the safezone (in seconds) |
+| Added | Float | ItemLifetimeInSafeZone | Lifetime of the items spawning in the safezone (in seconds) |
 
 To see the complete documentation about this file please [click on this link](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-SafeZoneSettings)
 
