@@ -92,14 +92,12 @@ To see the complete documentation about this file please [click on this link](ht
 | Added | Array | VehiclesConfig | A list of vehicles config (see example bellow) |
 | Added | String | VehiclesConfig -> ClassName | The classname of the vehicle (can also be the base class) |
 | Added | String | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
-| Added | String | VehiclesConfig -> Weight | The weight of the car. Currently used to decide if a vehicle can or cannot tow |
 
 ```c
 "VehiclesConfig": [
     {
         "ClassName": "OffroadHatchback",
-        "CanPlayerAttach": 0,
-        "Weight": 1150.0
+        "CanPlayerAttach": 0
     },
 ```
 
