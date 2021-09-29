@@ -91,7 +91,7 @@ To see the complete documentation about this file please [click on this link](ht
 | Added | Bool | RevvingOverMaxRPMRuinsEngineInstantly | If set to 1 (enabled), going beyond the max RPM (at the end of the RED) will destroy the engine of the vehicle. |
 | Added | Array | VehiclesConfig | A list of vehicles config (see example bellow) |
 | Added | String | VehiclesConfig -> ClassName | The classname of the vehicle (can also be the base class) |
-| Added | String | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
+| Added | Bool | VehiclesConfig -> CanPlayerAttach | Should this vehicle allow player attachement ? |
 
 ```c
 "VehiclesConfig": [
