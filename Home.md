@@ -6,10 +6,11 @@
 
 ![table of contents](https://i.imgur.com/I0CimIG.png)
 
-## [Latest STABLE Update 1.6.32 - DayZ 1.14 - Friday, 8th October 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.33)
-## [Latest EXPERIMENTAL Update 1.6.33 - DayZ 1.14 - Friday, 15th October 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.33)
+## [Latest STABLE Update 1.6.4 - DayZ 1.14 - Thursday, 4th November 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.4)
+## [Latest EXPERIMENTAL Update 1.6.4 - DayZ 1.14 - Thursday, 4th November 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.4)
 
 ### Update Changes
+* [Update 1.6.4 - DayZ 1.14 - Thursday, 4th November 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.4)
 * [Update 1.6.33 - DayZ 1.14 - Friday, 15th October 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.33)
 * [Update 1.6.32 - DayZ 1.14 - Friday, 8th October 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.32)
 * [Update 1.6.31 - DayZ 1.14 - Sunday, 3rd October 2021](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/Update-1.6.31)
