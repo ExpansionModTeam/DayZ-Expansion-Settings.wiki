@@ -52,7 +52,7 @@ Now you need to add the mods to your mod list. You maybe have a panel to load a 
 
 `"-mod=@CF;@Dabs Framework;@DayZ-Expansion-Bundle;@DayZ-Expansion-Licensed"`
 
-Make sure they all have the same name in this command line than in your server directory root. If a mod folder is named `Community-Online-Tools`, the command line will need to have the exact same name.
+Make sure they all have the same name in this command line than in your server directory root. If a mod folder is named `@Community-Online-Tools`, the command line will need to have the exact same name.
 
 If a mod has spaces in it's name (for example `@Dabs Framework`), you can remove the space in the mod name (folder name and in the command line) if your server provider doesn't support mods with spaces.
 
