@@ -6,8 +6,8 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 
 ### Basics
 * [Installation Guide](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BServer-Hosting%5D-Installation-Guide) - What mods do you need, mission types xml files, traders
-* [How to update your mods](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-How-to-update-your-mods)
-* [Community Online Tools](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools) - How to be admin
+* [How to update your mods](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings//wiki/%5BServer-Hosting%5D-How-to-update-your-mods)
+* [Community Online Tools](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings//wiki/%5BServer-Hosting%5D-Admin-Permissions-and-Tools) - How to be admin
 
 ### Mod configs
 * Expansion AI
