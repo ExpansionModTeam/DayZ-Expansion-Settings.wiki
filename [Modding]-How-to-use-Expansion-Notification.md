@@ -9,7 +9,7 @@ ExpansionNotification("Title Text", "My notification message").Error(identity); 
 ExpansionNotification("Title Text", "My notification message").Info(identity);     // Example for a info message in expansion
 
 // Examples for a message where you can control icon (parameter 3), color (parameter 4) and the time (parameter 5) how long the notification gets displayed
-ExpansionNotification(new StringLocaliser("STR_EXPANSION_MISSION_NOTIF_TITLE", "Airdrop"), new StringLocaliser("STR_EXPANSION_MISSION_AIRDROP_HEADING_TOWARDS", "Kamenka"), "Airdrop", COLOR_EXPANSION_NOTIFICATION_MISSION, 7.0).Create(identity); // Format to use CF_Localiser
+ExpansionNotification(new StringLocaliser("STR_EXPANSION_MISSION_NOTIF_TITLE", "Airdrop"), new StringLocaliser("STR_EXPANSION_MISSION_AIRDROP_HEADING_TOWARDS", "Kamenka"), "Airdrop", COLOR_EXPANSION_NOTIFICATION_MISSION, 7.0).Create(identity);
 
 ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXPANSION_NOTIFICATION_MISSION, time).Create(identity);  // Format to use normal string text
 ```
