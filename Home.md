@@ -30,15 +30,15 @@ If you experience any bugs or problems, please join our [Discord](https://discor
 * [[DayZeEditor] by shawminator#1073](https://discord.gg/5EHE49Kjsv) - Community made tool to manage your Expansion Settings and your Mission Economy files.
 
 ### Modding
-* [Expansion Scripts](https://github.com/salutesh/DayZ-Expansion-Scripts/tree/experimental/DayZExpansion) - updated automatically with every updates
-* [Adding custom loading screen](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-loading-screen) - Doesnt require Expansion !
-* [Adding skins](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-skins)
-* [How to use the Expansion Notification](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
-* [Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons)
+* [Expansion Scripts](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/tree/experimental/DayZExpansion) - updated automatically with every updates
+* [Adding custom loading screen](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BModding%5D-Adding-custom-loading-screen) - Doesnt require Expansion !
+* [Adding skins](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BModding%5D-Adding-skins)
+* [How to use the Expansion Notification](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BModding%5D-How-to-use-Expansion-Notification)
+* [Adding custom icons](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BModding%5D-Adding-custom-icons)
 
 ### Misc
-* [How to convert to .map](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-Updating-your-mapping-to-the-new-method)
-* [Icons List](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BServer-Hosting%5D-List-of-default-icon-names)
+* [How to convert to .map](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BServer-Hosting%5D-Updating-your-mapping-to-the-new-method)
+* [Icons List](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BServer-Hosting%5D-Icon-List)
 
 ![feedback](https://i.imgur.com/Acaxhte.png)
 
