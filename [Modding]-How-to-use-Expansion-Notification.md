@@ -18,7 +18,7 @@ ExpansionNotification("Title Text", "My notification message", "Boat", COLOR_EXP
 
 Expansion provides a wide variety of default icons you can use, see [List of default icon names](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BServer-Hosting%5D-Icon-List).
 
-See [Adding custom icons](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki/%5BModding%5D-Adding-custom-icons) on how to add custom icons. You can also provide a full path, although that is not recommended.
+See [Adding custom icons](https://github.com/ExpansionModTeam/DayZ-Expansion-Settings/wiki/%5BModding%5D-Adding-custom-icons) on how to add custom icons. You can also provide a full path, although that is not recommended.
 The icon need to be in **edds** or **paa** format.
 
 ### COLOR
