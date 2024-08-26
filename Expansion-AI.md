@@ -2,6 +2,9 @@
 
 The Expansion Mod AI is the direct follow up of a discontinued mod named "Enfusion AI". Introducing AI Factions which can be configured to do various things such as patrols, follow your orders, fight against threats, taunt you.
 
+> [!WARNING] 
+> This Section is currently under construction
+
 # Settings
 - AISettings
 - AIPatrolSettings
