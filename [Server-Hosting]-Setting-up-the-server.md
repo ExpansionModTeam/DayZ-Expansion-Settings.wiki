@@ -111,15 +111,15 @@ If you can't find any errors in the logs try the following :
 
 Please note: Some users thought their server was frozen while in fact it was the "!!! String CORRUPTED - FIX OnStoreLoad() !!!" issue.
 
-##### Server not powerful enough
+#### Server not powerful enough
 
 Some server providers are not powerful enough to run the **expansion custom mapping** and **building interiors**. You can disable this two features in your `server profile (in your "server profile" aka "config" aka "sc") => expansionmod => settings => GeneralSettings.json` and change this two settings from 1 to 0 if it's enabled.
 
-##### ExpansionMod, Missions folder empty
+#### ExpansionMod, Missions folder empty
 
 If your `server profile (aka "config" aka "sc") => expansionmod => missions` is empty, delete the "MissionSettings.json" from the settings folder
 
-##### The server can't find the mission (mpmission/dayzoffline.mapname)
+#### The server can't find the mission (mpmission/dayzoffline.mapname)
 
 In this case, make sure the server is trying to open a mission with the correct name. A missing letter can change everything !
 
