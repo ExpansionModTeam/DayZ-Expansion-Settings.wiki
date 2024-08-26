@@ -96,11 +96,11 @@ First, **look for a crash log**. It should be a text file with the name crash_ti
 If you don't see any crash logs, look for "dayzserver_timedate_timedate.rpt" (NOT mdmp). Open it, if this file is really small (only a couple of lines). It might be a issue with your mod loading list. Probably a typo !
 
 ## Troubleshooting
-#### !!! String CORRUPTED - FIX OnStoreLoad() !!! (or) scripted varibales corrupted
+### !!! String CORRUPTED - FIX OnStoreLoad() !!! (or) scripted varibales corrupted
 
 Your "storage_x" (x being a number) is using the vanilla storage format. Wipe this folder to use the CF storage format. This will wipe all player progression however.
 
-#### Infinite loading screen, server frozen
+### Infinite loading screen, server frozen
 
 Check your logs and look for a error.
 If you can find a error talking about a json error with a setting file. It usualy mean this file is broken (missing line for example). Revert your changes or fix the mistake manualy or with a json validator.
@@ -111,18 +111,18 @@ If you can't find any errors in the logs try the following :
 
 Please note: Some users thought their server was frozen while in fact it was the "!!! String CORRUPTED - FIX OnStoreLoad() !!!" issue.
 
-#### Server not powerful enough
+### Server not powerful enough
 
 Some server providers are not powerful enough to run the **expansion custom mapping** and **building interiors**. You can disable this two features in your `server profile (in your "server profile" aka "config" aka "sc") => expansionmod => settings => GeneralSettings.json` and change this two settings from 1 to 0 if it's enabled.
 
-#### ExpansionMod, Missions folder empty
+### ExpansionMod, Missions folder empty
 
 If your `server profile (aka "config" aka "sc") => expansionmod => missions` is empty, delete the "MissionSettings.json" from the settings folder
 
-#### The server can't find the mission (mpmission/dayzoffline.mapname)
+### The server can't find the mission (mpmission/dayzoffline.mapname)
 
 In this case, make sure the server is trying to open a mission with the correct name. A missing letter can change everything !
 
-#### BattlEye initialization failed
+### BattlEye initialization failed
 
 The battlEye dll is missing from the battlEye folder of your server profile (also known as "config" or "sc"). A copy paste of this missing dll should do the job in most cases.
